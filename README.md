@@ -1,1 +1,18 @@
-# EWESB-Coder-Cic
+EWESB Coder
+
+Start the car and wait until the CIC screen is fully on. Then:
+
+1. Plug the USB in.
+2. Wait for the menu to appear.
+3. The menu shows READ, Settings, and Close. Press READ.
+4. See whether anything needs writing.
+5. If a write is needed, choose WRITE AKTIV and confirm. It writes only what is still nicht_aktiv, then the CIC reboots.
+6. If all five are already aktiv, there is no write and no reboot.
+7. To put the five parameters back, open Settings and choose Revert. Revert is available only after a successful READ. Confirm Revert. It changes only the parameters that are currently aktiv back to nicht_aktiv, then the CIC reboots.
+8. If all five are already nicht_aktiv, Revert does not write and the CIC does not reboot.
+9. A failed write, a failed read-back, or no change does not reboot.
+10. Unplug the USB.
+
+Copy copie_scr.sh and CFW/ to the root of a FAT32 stick. CFW must contain coding_menu, codingmenu, diag_read, diag_write_aktiv, diag_write_revert, and dspload. Plug the stick in after the CIC has started. A stick already in the port at boot is ignored.
+
+CFW by JMalm.
