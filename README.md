@@ -15,4 +15,6 @@ Start the car and wait until the CIC screen is fully on. Then:
 
 Copy copie_scr.sh and CFW/ to the root of a FAT32 stick. CFW must contain coding_menu, codingmenu, diag_read, diag_write_aktiv, diag_write_revert, and dspload. Plug the stick in after the CIC has started. A stick already in the port at boot is ignored.
 
+Only tested on E-series. Not F-series compatible yet.
+
 CFW by JMalm.
