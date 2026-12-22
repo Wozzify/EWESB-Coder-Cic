@@ -18,4 +18,8 @@ Copy copie_scr.sh and CFW/ to the root of a FAT32 stick. CFW must contain coding
 
 Only tested on E-series. Not F-series compatible yet.
 
+Debug (if the menu does not work)
+
+Do a Read, then Write if needed. Wait for the reboot, reinsert the USB stick, and do another Read to see if it updated. If it did not, go to Settings and press Dump. Wait for the dump to finish, then compress all of the files and send them.
+
 CFW by JMalm.
