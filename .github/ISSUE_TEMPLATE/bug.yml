@@ -25,7 +25,7 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: Attach the compressed dump files, or paste log text. Include the files from Read, Write if needed, reboot, Read again, and Settings Dump.
+      description: Attach the compressed dump files, or paste log text. Include the files from Read, Write if needed, reboot, Read again, and Settings Dump. Do not attach fs0.img.
     validations:
       required: true
   - type: checkboxes
@@ -34,4 +34,11 @@ body:
       label: Car logs
       options:
         - label: The car logs are attached
+          required: true
+  - type: checkboxes
+    id: no-fs0
+    attributes:
+      label: fs0.img
+      options:
+        - label: I did not attach fs0.img
           required: true
