@@ -10,8 +10,9 @@ Start the car and wait until the CIC screen is fully on. Then:
 6. If all five are already aktiv, there is no write and no reboot.
 7. To put the five parameters back, open Settings and choose Revert. Revert is available only after a successful READ. Confirm Revert. It changes only the parameters that are currently aktiv back to nicht_aktiv, then the CIC reboots.
 8. If all five are already nicht_aktiv, Revert does not write and the CIC does not reboot.
-9. A failed write, a failed read-back, or no change does not reboot.
-10. Unplug the USB.
+9. Settings also has Dump. Dump copies L6Version.txt, hbdata.version, starter.cfg, HmiMain crash cores if present, and /dev/fs0 to CICVER/ on the stick. Dump does not write coding and does not reboot. Dump is a Settings choice. Startup does not dump.
+10. A failed write, a failed read-back, or no change does not reboot.
+11. Unplug the USB.
 
 Copy copie_scr.sh and CFW/ to the root of a FAT32 stick. CFW must contain coding_menu, codingmenu, diag_read, diag_write_aktiv, diag_write_revert, and dspload. Plug the stick in after the CIC has started. A stick already in the port at boot is ignored.
 
