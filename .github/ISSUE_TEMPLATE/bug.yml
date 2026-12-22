@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a problem with EWESB Coder
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the menu does not work, collect logs before you open this issue:
+
+        1. Do a Read, then Write if needed.
+        2. Wait for the reboot, reinsert the USB stick, and do another Read to see if it updated.
+        3. If it did not, go to Settings and press Dump.
+        4. Wait for the dump to finish, then compress all of the files and send them.
+
+        Attach those compressed car logs to this issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem, including what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Attach the compressed dump files, or paste log text. Include the files from Read, Write if needed, reboot, Read again, and Settings Dump.
+    validations:
+      required: true
+  - type: checkboxes
+    id: logs-attached
+    attributes:
+      label: Car logs
+      options:
+        - label: The car logs are attached
+          required: true
