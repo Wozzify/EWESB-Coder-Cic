@@ -1,5 +1,7 @@
 EWESB Coder
 
+This is a community project with lots of community members. It is free for all for non-commercial community use. Commercial use is not allowed. It is provided as-is. Use it at your own risk. The authors and community members accept no responsibility for damage, coding changes, vehicle issues, or any action a user takes. Nobody is responsible for a user's own actions.
+
 Start the car and wait until the CIC screen is fully on. Then:
 
 1. Plug the USB in.
@@ -23,3 +25,11 @@ Debug (if the menu does not work)
 Do a Read, then Write if needed. Wait for the reboot, reinsert the USB stick, and do another Read to see if it updated. If it did not, go to Settings and press Dump. Wait for the dump to finish, then compress all of the files and send them.
 
 CFW by JMalm.
+
+## License
+
+This software is licensed under the PolyForm Noncommercial License 1.0.0. See LICENSE.
+
+It is free for all for non-commercial community use. Commercial use is not allowed. It is provided as-is, with no warranty. Use it at your own risk.
+
+This is a community project with lots of community members. The authors and community members accept no responsibility for damage, coding changes, vehicle issues, or any action a user takes. Nobody is responsible for a user's own actions.
