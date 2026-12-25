@@ -1,5 +1,7 @@
 EWESB Coder V2.0.0 (e-series + f-series unified)
 
+KNOWN ISSUE : if you run probe on f series, you must reboot and replug USB before write
+
 This is a community project with lots of community members. It is free for all for non-commercial community use. Commercial use is not allowed. It is provided as-is. Use it at your own risk. The authors and community members accept no responsibility for damage, coding changes, vehicle issues, or any action a user takes. Nobody is responsible for a user's own actions.
 
 Start the car and wait until the CIC screen is fully on. Then:
