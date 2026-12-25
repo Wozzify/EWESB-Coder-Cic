@@ -18,7 +18,28 @@ Start the car and wait until the CIC screen is fully on. Then:
 
 Copy copie_scr.sh and CFW/ to the root of a FAT32 stick. CFW must contain coding_menu, codingmenu, diag_read, diag_write_aktiv, diag_write_revert, and dspload. Plug the stick in after the CIC has started. A stick already in the port at boot is ignored.
 
-Only tested on E-series. Not F-series compatible yet.
+## F-series (CIC): do FS PROBE first
+
+On an f-series CIC the stick detects the car automatically after a
+READ. The first thing to run on an f-series car is FS PROBE:
+
+1. After READ, open **Settings** and press **FS PROBE**. It reads the
+   coding, decodes the five parameters, and safely tests the write
+   path by writing the same bytes back and verifying them. The coding
+   does not change and the car does not reboot.
+2. Check the bottom line. `FS read ok` means the check completed and
+   this car can be coded by the stick.
+3. After FS PROBE is ok, WRITE AKTIV and Revert work on f-series the
+   same way as on e-series: WRITE AKTIV writes only the parameters
+   that are still nicht_aktiv, Revert writes only the ones that are
+   aktiv, and the CIC reboots after a successful write.
+4. Leave the stick in until the menu comes back, then Close and
+   unplug.
+
+FS PROBE runs on e-series cars too if you want the extra check, but it
+is required on f-series before the first write. The log line
+`SERIES_DETECTED` in the CODINGMENU folder records which series the
+stick detected.
 
 Debug (if the menu does not work)
 
