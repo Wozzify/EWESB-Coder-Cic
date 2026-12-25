@@ -1,4 +1,4 @@
-EWESB Coder V1.0.2
+EWESB Coder V2.0.0 (e-series + f-series unified)
 
 This is a community project with lots of community members. It is free for all for non-commercial community use. Commercial use is not allowed. It is provided as-is. Use it at your own risk. The authors and community members accept no responsibility for damage, coding changes, vehicle issues, or any action a user takes. Nobody is responsible for a user's own actions.
 
@@ -33,3 +33,12 @@ This software is licensed under the PolyForm Noncommercial License 1.0.0. See LI
 It is free for all for non-commercial community use. Commercial use is not allowed. It is provided as-is, with no warranty. Use it at your own risk.
 
 This is a community project with lots of community members. The authors and community members accept no responsibility for damage, coding changes, vehicle issues, or any action a user takes. Nobody is responsible for a user's own actions.
+
+V2.0.0 note: the stick now works on e-series AND f-series CIC head
+units. After a READ it detects the car automatically (logged as
+SERIES_DETECTED e or f). On e-series, WRITE AKTIV / Revert / SVS
+toggle work as before. On f-series, WRITE AKTIV / Revert use a
+different coding method and Settings also shows FS PROBE, which reads
+the coding and safely tests the write path (same bytes written back,
+no change, no reboot). If the bottom line says Series unknown, run
+READ again.
