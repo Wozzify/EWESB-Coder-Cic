@@ -23,7 +23,7 @@ Start the car and wait until the CIC screen is fully on. Then:
 
 ## USB stick
 
-Copy `copie_scr.sh` and `CFW/` to the root of a FAT32 stick.
+Copy `copie_scr.sh` and `CFW/` from `usb` to the root of a FAT32 stick.
 
 `CFW` must contain:
 
